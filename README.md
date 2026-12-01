@@ -1,4 +1,4 @@
-# Adeptus Detailing — car-wash & detailing studio website (making of)
+# Adeptus Mirror Line Concept — car-wash & detailing studio website (making of)
 
 A one-page website for **Adeptus Detailing**, a car detailing studio. You scroll, and the car gets washed on screen: dust → foam → rinse → dry → shine, under a hex-light studio ceiling. Then come water beading in macro, swirl marks erased with a drag, a PPF-vs-ceramic comparator painted onto the car's own door, a paint and wrap picker, a tune section with exhaust flames, and booking.
 

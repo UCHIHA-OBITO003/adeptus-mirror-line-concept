@@ -1,4 +1,4 @@
-# Prompts
+# Adeptus Mirror Line Concept — Prompts
 
 These are the prompts, one per section, written the way we gave them to Claude Code: short and specific, usually with a screenshot attached. Every first build was followed by a few "fix this" rounds. The useful ones are listed too.
 
